@@ -1,0 +1,76 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradle Build Application</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f4f8;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .container {
+            background: white;
+            max-width: 600px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #2563eb;
+        }
+
+        p {
+            color: #444;
+            line-height: 1.6;
+        }
+
+        .info {
+            background: #eaf1ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        footer {
+            margin-top: 25px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Gradle Build Application</h1>
+
+        <p>
+            Welcome to my Gradle Build Application project.
+            This project demonstrates how to create, compile,
+            test and build a Java application using Gradle.
+        </p>
+
+        <div class="info">
+            <h3>Project Information</h3>
+            <p><strong>Project:</strong> Calculator Application</p>
+            <p><strong>Programming Language:</strong> Java</p>
+            <p><strong>Build Tool:</strong> Gradle</p>
+            <p><strong>Java Version:</strong> 21</p>
+            <p><strong>Testing Framework:</strong> JUnit 5</p>
+        </div>
+
+        <h3>Features</h3>
+        <p>Addition | Subtraction | Multiplication | Division</p>
+
+        <footer>
+            <p>Created as part of the Gradle Build Lab Exercise.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
